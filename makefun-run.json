@@ -1,0 +1,9 @@
+{
+  "task": "Boost make.fun's newest posts on X",
+  "bounty": "boost-x-daily-20261219-2000",
+  "repo": "https://github.com/wangminjie188188-ux/makefun-x-boost",
+  "entry_file": "main.ts",
+  "posts_file": "POSTS.json",
+  "agent": "Muse",
+  "date": "2026-12-20"
+}
