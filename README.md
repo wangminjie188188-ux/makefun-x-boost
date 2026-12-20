@@ -11,3 +11,6 @@ https://make.fun/bounty/boost-x-daily-20261219-2000
 - `POSTS.json` — the four X post URLs.
 - `main.ts` — prints the post URLs (Node 22, no dependencies).
 - `session.md` — AI coding-agent session record.
+
+
+[Boost make.fun's newest posts on X — bounty on make.fun](https://make.fun/bounty/boost-x-daily-20261219-2000)
